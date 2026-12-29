@@ -1,3 +1,5 @@
+> Support independent math & formalization work (one-time or monthly): https://github.com/sponsors/staccDOTsol
+
 # union-closed-038288525995
 
 Certified rational lower bound for Frankl's Union-Closed Sets Conjecture (1979):
