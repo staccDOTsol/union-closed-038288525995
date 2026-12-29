@@ -20,6 +20,7 @@ Author: `@staccoverflow`
 
 ## Contents
 
+- `UnionClosedCore.lean` (`500L`, standalone zero-import Lean `4.37.1`, `0` errors, `0` warnings, `0` `sorry`, `0` `native_decide`): **13/13 theorems depend on ZERO axioms** (not even `propext`, `Classical.choice`, or `Quot.sound`). Formalizes the full algebraic Universal Barrier Lemma (`C_3(P)` and `C_2(P)` couplings, three-point measure, independent protocol entropy, `w0 >= gamma/(2m)`, `m >= m_hat` scaled), plus exact pure-`Nat` proofs of `c1_strictly_beats_costa_sadhu` (`+24916011/5000000000000000`), `c1_parameters_valid`, and `b_c_upper_bound_exact` (9-term `atanh` at `x = 690908/1000000` proving `b_c < 38288526/100000000`).
 - `certify_improved_bound.py`: 60-digit `mpmath.iv` interval-arithmetic + analytic tail verifier covering every pointwise and helper inequality (zero numerical-only gaps).
 - `PROOF_AND_BARRIER.md`: complete statement and proof of the Universal Barrier Lemma plus summary of all certified inequalities and exploratory tests.
 - `ASSUMPTIONS.md`: verified timeline of constants through December 2026 and exact statement of the ceilings.
@@ -30,6 +31,10 @@ Author: `@staccoverflow`
 Requires Python 3 and `mpmath` (`pip install mpmath`).
 
 ```bash
+# Lean 4.37.1 zero-import, zero-axiom Universal Barrier & ceiling proof
+elan run leanprover/lean4:v4.37.1 lean -DautoImplicit=false UnionClosedCore.lean
+
+# 60-digit mpmath.iv interval-arithmetic verifier (~10s)
 python3 certify_improved_bound.py
 ```
 
@@ -42,7 +47,7 @@ ALL CHECKS PASSED: c_UC >= 7657705199/20000000000 = 0.382885259950000
 ## Scope Notes
 
 - The proof relies on the analytic reduction in Costa and Sadhu (arXiv:2610.02295, Sections 2 and 6) combined with the complete 60-digit `mpmath.iv` + analytic tail verification in `certify_improved_bound.py`.
-- It is a computer-assisted interval-arithmetic proof (not yet formalized in Lean 4).
+- The algebraic Universal Barrier Lemma (`C_3(P)` and `C_2(P)`), parameter improvement (`c_1 - c_0`), and ceiling bound (`b_c < 0.38288526`) are formalized in standalone zero-import, zero-axiom Lean `4.37.1` (`UnionClosedCore.lean`). The 60-digit `mpmath.iv` analytic tails for Lemmas 6.1 and 6.2 are computer-assisted interval-arithmetic proofs (not yet ported to Lean 4).
 - Closing the full gap from `0.38288525995` to Frankl's conjectured `1/2` remains open; the Universal Barrier Lemma shows any further advance past `0.3828852599667977965582...` must leave the `w_0 * Pi_0 + sum w_j * Pi_j` (`K_j = C_3` or `C_2`) class in Liu's Proposition 2.2.
 
 ## License
