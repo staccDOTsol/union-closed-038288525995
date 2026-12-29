@@ -1,0 +1,50 @@
+# union-closed-038288525995
+
+Certified rational lower bound for Frankl's Union-Closed Sets Conjecture (1979):
+
+$$c_{\mathrm{UC}} \ge \frac{7657705199}{20000000000} = 0.38288525995$$
+
+Author: `@staccoverflow`
+
+## Summary
+
+1. **Strict rational improvement over Costa and Sadhu (Oct 2026, arXiv:2610.02295, Theorem 1.2):**
+   - Previous rigorous bound: `c_UC >= 1914426274833989 / 5000000000000000 = 0.3828852549667978`.
+   - This repository: `c_UC >= 7657705199 / 20000000000 = 0.38288525995`.
+   - Improvement: `+24916011 / 5000000000000000 = +4.9832022e-9`.
+   - Gap to the universal ceiling `b_c = 0.3828852599667977965582...`: `1.679779656e-11` (closes 99.66% of the remaining gap).
+   - Parameters: `ell_1 = 3523403 / 5000000 = 0.7046806`, `m_1 = 12342294801 / 20000000000`, `alpha_1 = 1 / (2 m_1) + 1 / 10^11`, `beta_1 = 1 - alpha_1`.
+
+2. **Stronger Universal Barrier Lemma (beyond Costa-Sadhu Theorem 7.1):**
+   - Proves that NO convex combination `w_0 * Pi_0 + sum_{j>=1} w_j * Pi_j` of the independent protocol `Pi_0` with ANY conditionally i.i.d. protocols `Pi_j` (`K_j(mu) = C_3(mu)`) or symmetric-coupling protocols (`K_j(mu) = C_2(mu)`, e.g. Sawin's `Pi_max`) can beat `b_c = 0.3828852599667977965582...` in Liu's Proposition 2.2, even without replacing `H(Pi_j(0,0))` by a product `psi_j(x) psi_j(y)`.
+
+## Contents
+
+- `certify_improved_bound.py`: 60-digit `mpmath.iv` interval-arithmetic + analytic tail verifier covering every pointwise and helper inequality (zero numerical-only gaps).
+- `PROOF_AND_BARRIER.md`: complete statement and proof of the Universal Barrier Lemma plus summary of all certified inequalities and exploratory tests.
+- `ASSUMPTIONS.md`: verified timeline of constants through December 2026 and exact statement of the ceilings.
+- `SHA256SUMS.txt`: SHA-256 checksums for all tracked files.
+
+## Reproducing the Certification
+
+Requires Python 3 and `mpmath` (`pip install mpmath`).
+
+```bash
+python3 certify_improved_bound.py
+```
+
+Expected result: exit code `0` in ~10 seconds, ending with:
+
+```text
+ALL CHECKS PASSED: c_UC >= 7657705199/20000000000 = 0.382885259950000
+```
+
+## Scope Notes
+
+- The proof relies on the analytic reduction in Costa and Sadhu (arXiv:2610.02295, Sections 2 and 6) combined with the complete 60-digit `mpmath.iv` + analytic tail verification in `certify_improved_bound.py`.
+- It is a computer-assisted interval-arithmetic proof (not yet formalized in Lean 4).
+- Closing the full gap from `0.38288525995` to Frankl's conjectured `1/2` remains open; the Universal Barrier Lemma shows any further advance past `0.3828852599667977965582...` must leave the `w_0 * Pi_0 + sum w_j * Pi_j` (`K_j = C_3` or `C_2`) class in Liu's Proposition 2.2.
+
+## License
+
+MIT License. See `LICENSE`.
