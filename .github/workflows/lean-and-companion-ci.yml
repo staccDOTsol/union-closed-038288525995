@@ -1,0 +1,52 @@
+name: Lean and companion verification
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: self-hosted
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Check the manifest before running repository code
+        run: sha256sum --check --strict SHA256SUMS.txt
+
+      - name: Use Lean 4.37.1
+        shell: bash
+        run: |
+          set -euo pipefail
+          pin=leanprover/lean4:v4.37.1
+          test "$(cat lean-toolchain)" = "$pin"
+          if command -v lean >/dev/null && lean --version | grep -q '^Lean (version 4\.37\.1,'; then
+            echo "Using Lean 4.37.1 from PATH"
+          else
+            if ! command -v elan >/dev/null; then
+              sudo apt-get update
+              sudo apt-get install -y elan
+            fi
+            elan toolchain install "$pin"
+          fi
+          lean --version | grep '^Lean (version 4\.37\.1,'
+
+      - name: Audit Lean and replay all certificates
+        run: python3 -I -B ci/verify.py
+
+      - name: Recheck integrity and reject checkout changes
+        if: always()
+        run: |
+          sha256sum --check --strict SHA256SUMS.txt
+          git diff --exit-code HEAD --
+          test -z "$(git ls-files --others --exclude-standard)"

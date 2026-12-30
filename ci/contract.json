@@ -1,0 +1,420 @@
+{
+  "proofs": {
+    "UnionClosedCore.lean": {
+      "UnionClosedCore.OrdField.add_assoc": [],
+      "UnionClosedCore.OrdField.add_comm": [],
+      "UnionClosedCore.OrdField.add_le_add": [],
+      "UnionClosedCore.OrdField.add_lt_add_of_lt_of_le": [],
+      "UnionClosedCore.OrdField.add_neg_self": [],
+      "UnionClosedCore.OrdField.add_zero": [],
+      "UnionClosedCore.OrdField.c2_coupling_sum_one": [],
+      "UnionClosedCore.OrdField.c2_w00.eq_1": [],
+      "UnionClosedCore.OrdField.c3_coupling_marginal_and_yy_mass": [],
+      "UnionClosedCore.OrdField.c3_coupling_sum_one": [],
+      "UnionClosedCore.OrdField.c3_coupling_weights_nonneg": [],
+      "UnionClosedCore.OrdField.c3_w00.eq_1": [],
+      "UnionClosedCore.OrdField.c3_wQ.eq_1": [],
+      "UnionClosedCore.OrdField.div_pos": [],
+      "UnionClosedCore.OrdField.le_of_lt": [],
+      "UnionClosedCore.OrdField.le_of_mul_le_mul_pos_right": [],
+      "UnionClosedCore.OrdField.le_of_sub_nonneg": [],
+      "UnionClosedCore.OrdField.le_refl": [],
+      "UnionClosedCore.OrdField.le_trans": [],
+      "UnionClosedCore.OrdField.lt_of_le_of_lt": [],
+      "UnionClosedCore.OrdField.lt_of_lt_of_le": [],
+      "UnionClosedCore.OrdField.mk.inj": [],
+      "UnionClosedCore.OrdField.mk.injEq": [
+        "propext"
+      ],
+      "UnionClosedCore.OrdField.mk.sizeOf_spec": [],
+      "UnionClosedCore.OrdField.mul_add": [],
+      "UnionClosedCore.OrdField.mul_assoc": [],
+      "UnionClosedCore.OrdField.mul_comm": [],
+      "UnionClosedCore.OrdField.mul_div_cancel": [],
+      "UnionClosedCore.OrdField.mul_le_mul_nonneg_left": [],
+      "UnionClosedCore.OrdField.mul_neg": [],
+      "UnionClosedCore.OrdField.mul_one": [],
+      "UnionClosedCore.OrdField.mul_pos": [],
+      "UnionClosedCore.OrdField.mul_zero": [],
+      "UnionClosedCore.OrdField.ne_of_pos": [],
+      "UnionClosedCore.OrdField.neg_add": [],
+      "UnionClosedCore.OrdField.neg_neg": [],
+      "UnionClosedCore.OrdField.p0.eq_1": [],
+      "UnionClosedCore.OrdField.p1.eq_1": [],
+      "UnionClosedCore.OrdField.pi0_three_point_entropy": [],
+      "UnionClosedCore.OrdField.sub_def": [],
+      "UnionClosedCore.OrdField.sub_nonneg_of_le": [],
+      "UnionClosedCore.OrdField.three_point_mean_eq_m": [],
+      "UnionClosedCore.OrdField.three_point_sum_one": [],
+      "UnionClosedCore.OrdField.three_point_weights_nonneg": [],
+      "UnionClosedCore.OrdField.two.eq_1": [],
+      "UnionClosedCore.OrdField.universal_barrier_m_ge_mhat_scaled": [],
+      "UnionClosedCore.OrdField.universal_barrier_w0_ge": [],
+      "UnionClosedCore.OrdField.zero_lt_one": [],
+      "UnionClosedCore.QPos.mk.inj": [],
+      "UnionClosedCore.QPos.mk.injEq": [
+        "propext"
+      ],
+      "UnionClosedCore.QPos.mk.sizeOf_spec": [],
+      "UnionClosedCore.b_c_upper_bound_exact": [],
+      "UnionClosedCore.c1_parameters_valid": [],
+      "UnionClosedCore.c1_strictly_beats_costa_sadhu": [],
+      "UnionClosedCore.instDecidableEqQPos.decEq._proof_1": [],
+      "UnionClosedCore.instDecidableEqQPos.decEq._proof_2": [],
+      "UnionClosedCore.instDecidableEqQPos.decEq._proof_3": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.add_left_comm": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.add_mul": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.add_nonneg": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.add_sub_cancel": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.div_mul_cancel_left": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.le_of_mul_le_mul_pos_left": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.mul_nonneg": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.mul_sub": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.neg_mul": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.sub_mul": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.sub_self": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.zero_add": [],
+      "_private.UnionClosedCore.0.UnionClosedCore.OrdField.zero_mul": []
+    },
+    "HGRInvariance.lean": {
+      "HGRInvariance.OrdRing.add_assoc": [],
+      "HGRInvariance.OrdRing.add_comm": [],
+      "HGRInvariance.OrdRing.add_le_add": [],
+      "HGRInvariance.OrdRing.add_le_add_left": [],
+      "HGRInvariance.OrdRing.add_le_add_right": [],
+      "HGRInvariance.OrdRing.add_neg": [],
+      "HGRInvariance.OrdRing.add_nonneg": [],
+      "HGRInvariance.OrdRing.add_zero": [],
+      "HGRInvariance.OrdRing.bitMean_sq": [],
+      "HGRInvariance.OrdRing.bitPair.eq_1": [],
+      "HGRInvariance.OrdRing.bitPair_product": [],
+      "HGRInvariance.OrdRing.covariance.eq_1": [],
+      "HGRInvariance.OrdRing.covariance_succ": [],
+      "HGRInvariance.OrdRing.four_mul_le_sq_add": [],
+      "HGRInvariance.OrdRing.four_var_le_one": [],
+      "HGRInvariance.OrdRing.hgr_seq_induction": [],
+      "HGRInvariance.OrdRing.hgr_step_sq": [],
+      "HGRInvariance.OrdRing.joint.eq_1": [],
+      "HGRInvariance.OrdRing.joint.eq_2": [],
+      "HGRInvariance.OrdRing.joint.eq_def": [],
+      "HGRInvariance.OrdRing.joint.match_1.congr_eq_1": [],
+      "HGRInvariance.OrdRing.joint.match_1.congr_eq_2": [],
+      "HGRInvariance.OrdRing.joint_drop": [],
+      "HGRInvariance.OrdRing.joint_left": [],
+      "HGRInvariance.OrdRing.joint_nonneg": [],
+      "HGRInvariance.OrdRing.joint_one": [],
+      "HGRInvariance.OrdRing.joint_right": [],
+      "HGRInvariance.OrdRing.kernel_nonneg": [],
+      "HGRInvariance.OrdRing.le_of_sub_nonneg": [],
+      "HGRInvariance.OrdRing.le_refl": [],
+      "HGRInvariance.OrdRing.le_total": [],
+      "HGRInvariance.OrdRing.le_trans": [],
+      "HGRInvariance.OrdRing.left_distrib": [],
+      "HGRInvariance.OrdRing.mean.eq_1": [],
+      "HGRInvariance.OrdRing.mean.eq_2": [],
+      "HGRInvariance.OrdRing.mean.eq_def": [],
+      "HGRInvariance.OrdRing.mean.match_1.congr_eq_1": [],
+      "HGRInvariance.OrdRing.mean.match_1.congr_eq_2": [],
+      "HGRInvariance.OrdRing.mean_drop": [],
+      "HGRInvariance.OrdRing.mk.inj": [],
+      "HGRInvariance.OrdRing.mk.injEq": [
+        "propext"
+      ],
+      "HGRInvariance.OrdRing.mk.sizeOf_spec": [],
+      "HGRInvariance.OrdRing.mul_assoc": [],
+      "HGRInvariance.OrdRing.mul_comm": [],
+      "HGRInvariance.OrdRing.mul_four_eq": [],
+      "HGRInvariance.OrdRing.mul_le_mul_nonneg": [],
+      "HGRInvariance.OrdRing.mul_le_mul_of_nonneg_left": [],
+      "HGRInvariance.OrdRing.mul_le_mul_of_nonneg_right": [],
+      "HGRInvariance.OrdRing.mul_neg": [],
+      "HGRInvariance.OrdRing.mul_nonneg": [],
+      "HGRInvariance.OrdRing.mul_one": [],
+      "HGRInvariance.OrdRing.mul_zero": [],
+      "HGRInvariance.OrdRing.neg_add": [],
+      "HGRInvariance.OrdRing.neg_mul": [],
+      "HGRInvariance.OrdRing.neg_neg": [],
+      "HGRInvariance.OrdRing.noise_nonneg": [],
+      "HGRInvariance.OrdRing.pi5_corr_bound": [],
+      "HGRInvariance.OrdRing.pi5_fair_sharp": [],
+      "HGRInvariance.OrdRing.pi5_fair_sharp_at": [],
+      "HGRInvariance.OrdRing.pi5_sequential_centered": [],
+      "HGRInvariance.OrdRing.pi5_sequential_hgr": [],
+      "HGRInvariance.OrdRing.response_bound": [],
+      "HGRInvariance.OrdRing.response_pair_bound": [],
+      "HGRInvariance.OrdRing.right_distrib": [],
+      "HGRInvariance.OrdRing.shuffle": [],
+      "HGRInvariance.OrdRing.sq.eq_1": [],
+      "HGRInvariance.OrdRing.sq_add_eq": [],
+      "HGRInvariance.OrdRing.sq_add_le_prod_add": [],
+      "HGRInvariance.OrdRing.sq_le_sq_of_nonneg": [],
+      "HGRInvariance.OrdRing.sq_mul": [],
+      "HGRInvariance.OrdRing.sq_nonneg": [],
+      "HGRInvariance.OrdRing.sq_sub_eq": [],
+      "HGRInvariance.OrdRing.sub_eq": [],
+      "HGRInvariance.OrdRing.sub_nonneg_of_le": [],
+      "HGRInvariance.OrdRing.sub_self": [],
+      "HGRInvariance.OrdRing.variance.eq_1": [],
+      "HGRInvariance.OrdRing.variance_succ": [],
+      "HGRInvariance.OrdRing.zero_add": [],
+      "HGRInvariance.OrdRing.zero_le_four": [],
+      "HGRInvariance.OrdRing.zero_le_one": [],
+      "HGRInvariance.OrdRing.zero_le_two": [],
+      "HGRInvariance.OrdRing.zero_mul": [],
+      "HGRInvariance.ell1_hgr_bound_exact": [],
+      "HGRInvariance.ell₂_factor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ell₂_factor._proof_1_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ell₂_fair_sharp": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ell₂_fair_sharp._proof_1_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ell₂_fair_sharp._proof_1_2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ell₂_fair_sharp._proof_1_3": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ell₂_in_unit": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ell₂_in_unit._proof_1_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ell₂_optimal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ell₂_optimal._proof_1_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ell₂_optimal._proof_1_2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ell₂_sequential_hgr": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ratRing._proof_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ratRing._proof_2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.ratRing._proof_3": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.rat_pi5_sequential_hgr": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "HGRInvariance.rat_pi5_sequential_hgr._proof_1_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.add_pairs": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.add_sub_swap": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.bitMean_const": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.bitMean_one": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.bitPair_add": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.bitPair_congr": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.controls_add": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.controls_weight": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.joint.match_1.eq_1": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.joint.match_1.eq_2": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.joint_add": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.joint_congr": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.joint_controls": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.mean.match_1.eq_1": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.mean.match_1.eq_2": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.mean_add": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.mean_congr": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.neg_zero": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.residual_controls": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.response_one": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.seq_controls": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.sub_mul_add_neg": [],
+      "_private.HGRInvariance.0.HGRInvariance.OrdRing.tilt_range": [],
+      "_private.HGRInvariance.0.HGRInvariance.rat_unscale": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.HGRInvariance.0.HGRInvariance.rat_unscale._proof_1_1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private.HGRInvariance.0.HGRInvariance.rat_unscale._proof_1_2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "EntropyEndpoint.lean": {
+      "DumitruV1.conditional_bound": [],
+      "DumitruV1.decimal_comparison": [],
+      "DumitruV1.exceeds_base": [],
+      "DumitruV1.unthin": [],
+      "EntropyEndpoint.Parts.mk.inj": [],
+      "EntropyEndpoint.Parts.mk.injEq": [
+        "propext"
+      ],
+      "EntropyEndpoint.Parts.mk.sizeOf_spec": [],
+      "EntropyEndpoint.coefficient_signs": [],
+      "EntropyEndpoint.common_denominator": [],
+      "EntropyEndpoint.corner_log_series": [],
+      "EntropyEndpoint.endpoint_enclosure": [],
+      "EntropyEndpoint.endpoint_log_series": [],
+      "EntropyEndpoint.exactTerms_exist": [],
+      "EntropyEndpoint.finite_enclosure": [],
+      "EntropyEndpoint.floor_bounds": [],
+      "EntropyEndpoint.floors.eq_1": [],
+      "EntropyEndpoint.floors.eq_2": [],
+      "EntropyEndpoint.floors.eq_def": [],
+      "EntropyEndpoint.floors_eq": [],
+      "EntropyEndpoint.geometric_tail": [],
+      "EntropyEndpoint.left_sign": [],
+      "EntropyEndpoint.logTerms.eq_1": [],
+      "EntropyEndpoint.logTerms.eq_2": [],
+      "EntropyEndpoint.logTerms.eq_def": [],
+      "EntropyEndpoint.logTerms.match_1.congr_eq_1": [],
+      "EntropyEndpoint.logTerms.match_1.congr_eq_2": [],
+      "EntropyEndpoint.log_domains": [],
+      "EntropyEndpoint.mul_assoc": [],
+      "EntropyEndpoint.mul_four": [],
+      "EntropyEndpoint.mul_swap": [],
+      "EntropyEndpoint.no_carry": [],
+      "EntropyEndpoint.partialSum.eq_1": [],
+      "EntropyEndpoint.partialSum.eq_2": [],
+      "EntropyEndpoint.partialSum.eq_def": [],
+      "EntropyEndpoint.perturbation_slack": [],
+      "EntropyEndpoint.prefix_rounding": [],
+      "EntropyEndpoint.reduced_argument": [],
+      "EntropyEndpoint.restore": [],
+      "EntropyEndpoint.right_sign": [],
+      "EntropyEndpoint.segment.eq_1": [],
+      "EntropyEndpoint.segment.eq_2": [],
+      "EntropyEndpoint.segment.eq_def": [],
+      "EntropyEndpoint.single_bound": [],
+      "EntropyEndpoint.strict_improvement": [],
+      "EntropyEndpoint.sum_split": [],
+      "EntropyEndpoint.tail_bound": [],
+      "EntropyEndpoint.tail_unit": [],
+      "EntropyEndpoint.tau_enclosure": [],
+      "EntropyEndpoint.weight_growth": [],
+      "Nat.div.eq_def": [],
+      "Nat.div.go.induct": [],
+      "PlaneCertificate.ceil_bounds": [],
+      "PlaneCertificate.plane_transfer": [],
+      "PlaneCertificate.rounded_upper": [],
+      "PlaneCertificate.square_step": [],
+      "PlaneCertificate.trial_simplex": [],
+      "TwoStep.corner_log_tail": [],
+      "TwoStep.shifted_target": [],
+      "TwoStep.small_bootstrap": [],
+      "TwoStep.small_log_bounds": [],
+      "TwoStep.small_margin": [],
+      "TwoStep.small_minimizer": [],
+      "V3.Corner.domains": [],
+      "V3.Corner.tight": [],
+      "V3.Obstruction.negative_score": [],
+      "V3.Obstruction.ranges": [],
+      "V3.bootstrap": [],
+      "V3.improvement": [],
+      "V3.small_margin": [],
+      "_private.EntropyEndpoint.0.EntropyEndpoint.floor_scaled": [],
+      "_private.EntropyEndpoint.0.EntropyEndpoint.logTerms.match_1.eq_1": [],
+      "_private.EntropyEndpoint.0.EntropyEndpoint.logTerms.match_1.eq_2": [],
+      "_private.EntropyEndpoint.0.EntropyEndpoint.product_power": [],
+      "_private.EntropyEndpoint.0.Nat.div.go.match_1.eq_1": [],
+      "_private.EntropyEndpoint.0.PlaneCertificate.addMul": [],
+      "_private.EntropyEndpoint.0.PlaneCertificate.extendTrial": [],
+      "_private.EntropyEndpoint.0.PlaneCertificate.powAdd": [],
+      "_private.EntropyEndpoint.0.PlaneCertificate.powDouble": []
+    }
+  },
+  "definitions": {
+    "HGRInvariance.ratRing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "types_sha256": {
+    "UnionClosedCore.lean": "1c176768597eda20eef749be7bd3b59a67e8fa044ce809b1d5d9d735d4144ad1",
+    "HGRInvariance.lean": "abf0ba3edee9d0631c7ed71c287df7fce4b287f42c54aa1de6f3325efff409d0",
+    "EntropyEndpoint.lean": "9e7f658f3763682adf4a8cd2876d5c5cac06b5e61a9d31d555c67ca8301594df"
+  },
+  "companions": {
+    "audit_v2.py": {
+      "stdout_sha256": "e91b45724dbba92fa657ca215476cf622bb35983992d919c97a232e02e1ec8df",
+      "lines": 163,
+      "summary": "PASS   157 theorems, 150 empty, all within std-3. Shared ell verified.",
+      "counts": [
+        "UnionClosedCore.lean   26/26 empty",
+        "HGRInvariance.lean   68/75 empty",
+        "EntropyEndpoint.lean   56/56 empty"
+      ]
+    },
+    "certify_improved_bound.py": {
+      "stdout_sha256": "0549ed63101e6fac2582241b4a93fa55e12b56aad0fa65d9bd278ebe7c0001fc",
+      "lines": 43,
+      "summary": "ALL CHECKS PASSED: c_UC >= 7657705199/20000000000 = 0.382885259950000",
+      "counts": [
+        "COUNTS helper=256 w=242 g=242 hessian=400 bisections=80 positive=1521 q0=26 outside=298 splits=1589"
+      ]
+    },
+    "certify_two_step.py": {
+      "stdout_sha256": "3cf4db681295e85ed90acc40b8b6be46491e78e042a215cce9cd5a588674db70",
+      "lines": 13,
+      "summary": "PASS 76044 corners and 65387 pairs at c = 400000994930761064/1000000000000000000",
+      "counts": [
+        "e <= 800/10^6: 11704 corners, 5050 planes, min gap/slope >= 994930761065/10^18"
+      ]
+    },
+    "certify_resampling_v3.py": {
+      "stdout_sha256": "fe0141422fa5a9d0d9ce7bee76fc51778896d5f149d3d8ad4dff9728b9e7974d",
+      "lines": 21,
+      "summary": "PASS 134412 corners and 179102 planes at c = 401110805350696172/1000000000000000000",
+      "counts": [
+        "560000  11400  57291 1110805350696172"
+      ]
+    }
+  }
+}

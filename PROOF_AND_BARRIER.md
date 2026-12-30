@@ -27,30 +27,32 @@ Using Costa-Sadhu's exact Lemma 6.1 + Lemma 6.2 framework (independent protocol 
 
 Comparison:
 - Strict gain over Costa-Sadhu Theorem 1.2: `+24916011 / 5000000000000000 = +4.9832022e-9`
-- Gap remaining to `b_c`: `1.679779656e-11` (closes 99.66% of the remaining gap to the universal barrier).
+- The gap to `b_c` is at most `1.67977965582046e-11`. The script uses a numerical root to propose the rational witness `x = 690907738725407754557261 / 10^24` and checks `b_c <= 1/2 - J(x)/log(2) <= 0.3828852599667977965582046` with interval arithmetic. The global characterization of the barrier is analytical.
 
 ### Certified Checks (`certify_improved_bound.py`, 60-digit `mpmath.iv`)
 
 1. Exact parameter sanity: `0 < ell_1 < 1`, `0 < tau_1 < 1`, `1/2 < m_1 < 1`, `0 < alpha_1, beta_1 < 1`, `alpha_1 + beta_1 = 1`, `c_1 > 0.3828852549667978`.
 2. Lemma 6.1 helper:
-   - `g_1(45/64) - 1/2 = 0.016021761606 > 0` (exact rational check).
-   - `W(1 + tau_1(1-2x)(1-y))(1 + tau_1(1-x)(1-2y)) - tau_1(1 - xyW) >= 0.5366675204 > 0` on `[0, 45/64]^2` (16x16 `iv` boxes).
+   - `g_1(45/64) - 1/2 = 268800555168659569 / 16777216000000000000 > 0` (exact rational check).
+   - `W(1 + tau_1(1-2x)(1-y))(1 + tau_1(1-x)(1-2y)) - tau_1(1 - xyW) >= 0.536667520362260779 > 0` on `[0, 45/64]^2` (16x16 `iv` boxes).
 3. Lemma 6.2 analytic tails:
    - Case 3: `8 beta_1 log 2 - 1/(2 m_1) >= 0.242130037106 > 0`.
    - Case 2: `beta_1 W_0(2) - 1/(2 m_1) >= 0.405493652469 > 0`.
    - Case 1: `(8/5) beta_1 sqrt(178/25) - 1/(2 m_1) >= 0.000002861638 > 0`.
-   - Complete zero-gap `mpmath.iv` + analytic tail certification of both helper inequalities for ALL `v > 0`:
-     * `W_0(v) >= (8/5) G(v)`: small tail `(0, 2^-12]` has `phi(2^-12) >= 0.3371718611 > 0`; large tail `[2, inf)` has `val(2) >= 0.1321827536 > 0`; compact middle `[2^-12, 2]` certified by 242 `iv` boxes (`min lb = 7.1373217532e-06 > 0`).
-     * `G(16v) >= (178/25) G(v)`: small tail `(0, 2^-12]` has `psi(2^-12) >= 38.3641449169 > 0`; large tail `[1, inf)` has `val(1) >= 2.7599998875 > 0`; compact middle `[2^-12, 1]` certified by 242 `iv` boxes (`min lb = 1.8840054994e-04 > 0`).
+   - For the helper inequalities on `v > 0`, the script checks the coefficients and endpoint values of the analytic tail bounds, then uses monotonicity on the compact middle.
+     * For `W_0(v) >= (8/5) G(v)`, the small tail `(0, 2^-12]` has `phi(2^-12) >= 0.3371718611`. The large tail `[2, inf)` has `val(2) >= 0.1321827535`. On `[2^-12, 2]`, 242 boxes give a difference of at least `0.000007137321753173`.
+     * For `G(16v) >= (178/25) G(v)`, the small tail `(0, 2^-12]` has `psi(2^-12) >= 38.3641449168`. The large tail `[1, inf)` has `val(1) >= 2.7599998874`. On `[2^-12, 1]`, 242 boxes give a difference of at least `0.000188400549938975`.
 4. Lemma 6.2 local strict convexity on `Q_0 = [0.31975, 0.41975]^2` (20x20 `iv` boxes):
-   - `F_ss >= 0.2219908056 > 0`
-   - `F_sigsig >= 0.2219908056 > 0`
-   - `Hess det >= 0.0276099739 > 0`
-   - Unique stationary point `s* in [0.36974898495220917157, 0.36974898495220917157]`
+   - `F_ss >= 0.221990438849845532 > 0`
+   - `F_sigsig >= 0.221990438849845532 > 0`
+   - `Hess det >= 0.027610559230362845 > 0`
+   - After 80 derivative bisections the unique stationary point has `s* in [0.369748984952209171567455, 0.369748984952209171567456]`.
    - `F_0(s*, s*) >= 3.9503490574738361e-11 > 0` certified everywhere in `Q_0`.
 5. Lemma 6.2 compact remainder (`2^-14 <= s <= 2`, `2^-10 <= sigma <= 32`, `s <= sigma <= 16s`):
-   - 1521 positive `iv` boxes (monotonicity + 1st-order MVT), 26 `Q_0`-covered, 138 outside domain.
-   - `min outside lb = 1.1595035546e-07 > 0`.
+   - Each split replaces one box with two closed boxes sharing an interior boundary. The 256 initial boxes and 1,589 splits yield 1,845 leaves, including 298 disjoint from the domain and 26 contained in the exact rational square `Q_0`.
+   - For the other 1,521 leaves, the verifier first takes the better of the monotonicity bound and the bound using `G(s)+G(sigma)-G(s+sigma) < 1`. If neither is positive, it applies a mean-value bound with interval derivatives and radii enclosing both endpoint distances from the center. If the result is still inconclusive, it subdivides. Every accepted box has `F_0 >= 0.000000115950355461828870`.
+
+The analytic reductions and monotonicity used in these checks come from Costa–Sadhu, Section 6. The Python replay verifies the numerical inequalities. The Lean files check the rational parameters and separate algebraic statements.
 
 ## 3. Result B: Stronger Universal Barrier Lemma (Beyond Costa-Sadhu Theorem 7.1)
 
